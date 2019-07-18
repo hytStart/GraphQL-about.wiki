@@ -1,3 +1,3 @@
 Welcome to the GraphQL-about wiki!
-### test this wiki
-1. what's this?
+### Test this wiki
+1. What's this?
